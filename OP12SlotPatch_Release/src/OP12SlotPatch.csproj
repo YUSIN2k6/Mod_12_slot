@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>OP12SlotPatch</AssemblyName>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="0Harmony">
+      <HintPath>D:\game\TCGG\TCG.Card.Shop.Simulator_LinkNeverDie.Com\BepInEx\core\0Harmony.dll</HintPath>
+    </Reference>
+    <Reference Include="BepInEx">
+      <HintPath>D:\game\TCGG\TCG.Card.Shop.Simulator_LinkNeverDie.Com\BepInEx\core\BepInEx.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>D:\game\TCGG\TCG.Card.Shop.Simulator_LinkNeverDie.Com\Card Shop Simulator_Data\Managed\Assembly-CSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>D:\game\TCGG\TCG.Card.Shop.Simulator_LinkNeverDie.Com\Card Shop Simulator_Data\Managed\UnityEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>D:\game\TCGG\TCG.Card.Shop.Simulator_LinkNeverDie.Com\Card Shop Simulator_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>D:\game\TCGG\TCG.Card.Shop.Simulator_LinkNeverDie.Com\Card Shop Simulator_Data\Managed\UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
